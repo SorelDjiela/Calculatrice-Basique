@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculatrice</title>
+    <link rel="stylesheet" href="css/">
+    <link rel="stylesheet" href="app.css ">
+</head>
+<body background=""> 
+    <div class="calculatrice" id="calculatrice">
+        <input type="text" id="ecran" readonly>
+        <p id="marque">SOREL'S CALCULATOR</p>
+        <div class="touche">
+            
+            <!--comment selectionner plusieurs elts a la fois,recupere un caracter special-->
+            <button class="op" id="clear" onclick="ClearValue()" >C</button>
+            <button class="op" onclick="recupereValeur('')">( </button>
+            <button class="op" onclick="recupereValeur('')">)</button>
+            <button class="op" onclick="recupereValeur('/')">/</button>
+            <button class="bouton" onclick="recupereValeur('7')">7</button>
+            <button class="bouton" onclick="recupereValeur('8')">8</button>
+            <button class="bouton" onclick="recupereValeur('9')">9</button>
+            <button class="op" onclick="recupereValeur('*')">*</button>
+            <button class="bouton" onclick="recupereValeur('4')">4</button>
+            <button class="bouton" onclick="recupereValeur('5')">5</button>
+            <button class="bouton" onclick="recupereValeur('6')">6</button>
+            <button class="op" onclick="recupereValeur('+')">+</button>
+            <button class="bouton" onclick="recupereValeur('1')">1</button>
+            <button class="bouton" onclick="recupereValeur('2')">2</button>
+            <button class="bouton" onclick="recupereValeur('3')">3</button>
+            <button class="op" onclick="recupereValeur('-')">-</button>
+            <button class="bouton" onclick="recupereValeur('0')">0</button>
+            <button class="bouton" onclick="recupereValeur('.')">.</button>
+            <button class="bouton" id="eq" onclick="calcule()">=</button>
+            <div id="all">
+                <button class="op" onclick="allumer()" id="poweron">On</button>
+                <button class="op" onclick="eteindre()" id="poweroff">Off</button>    
+            </div>
+            <script src="app.js"></script>
+        </div>
+    </div>
+</body>
+</html>
